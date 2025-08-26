@@ -1,0 +1,30 @@
+/*Fonte 1*/
+@font-face {
+      font-family: Terraria;
+      src: url("Terraria.TTF") format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+/*Fonte 2*/
+@font-face {
+      font-family: Minecraft;
+      src: url("MinecraftRegular-Bmg3.otf") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+    }
+/*Configurações*/
+p {width: 100%; font-family: Minecraft; font-weight: normal; color: rgb(214, 214, 44);}
+/*tamanho*/
+.titulo {color: rgb(196, 233, 34); font-family: Terraria;}
+.Luffy_pergunta { width: 10%;}
+.imagem01 { width: 60%;}
+.imagem02 { width: 60%;}
+.imagem03 { width: 60%;}
+/*Fundo*/
+body {
+  background-image: url('Terra.jpg'); /* Substitua pelo caminho do seu GIF */
+  background-size: cover; /* Faz o GIF cobrir toda a área */
+  background-repeat: no-repeat; /* Evita que o GIF se repita */
+  background-position: center; /* Centraliza o GIF */
+  background-attachment: fixed; /* Fixa o GIF na tela (opcional) */
+}
